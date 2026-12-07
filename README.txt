@@ -1,129 +1,115 @@
-# 🚗 LUXORA MOTORS
-### Premium Automotive Showroom
+LUXORA MOTORS
+Premium Automotive Showroom
+Multimedia Course Project - Project Documentation
 
-A modern luxury automotive showroom website featuring premium vehicles, detailed specifications, interactive car collections, and an automotive photography gallery.
 
-## 🌟 Project Overview
+--------------------------------------------------------------------------
+1. ABOUT THE PROJECT
+--------------------------------------------------------------------------
 
-LUXORA MOTORS is a Multimedia University Project designed to present luxury and high-performance vehicles through an elegant and responsive website.
+LUXORA MOTORS is a multi-page website built for a fictional premium
+automotive showroom. It presents a curated collection of thirty luxury and
+performance vehicles from twelve manufacturers, and shows how a showroom can
+be represented online through photography, layout and interaction.
 
-The project combines modern web design, interactive JavaScript functionality, automotive photography, and a Before & After photo-editing gallery.
+The site is built with HTML5, CSS3 and plain JavaScript, with no framework
+and no backend, so that every part of it can be explained and demonstrated
+during the discussion.
 
-## ✨ Features
+Live site:  https://adhamel7dad.github.io/LUXORA-MOTORS/
+Repository: https://github.com/AdhamEl7dad/LUXORA-MOTORS
 
-- **30 Luxury Vehicles:** A collection of 30 vehicles from 12 international automotive brands.
-- **Vehicle Details:** Detailed specifications, performance information, and vehicle descriptions.
-- **Smart Search:** Search vehicles by brand and model.
-- **Advanced Filtering:** Filter by brand, price, category, fuel type, and transmission.
-- **Sorting Options:** Sort vehicles by price, year, and brand.
-- **Featured Vehicles:** Highlighted premium automotive models.
-- **Photo Gallery:** Automotive image gallery with an interactive viewer.
-- **Photoshop Before & After:** Five automotive photo-editing comparison projects.
-- **Responsive Design:** Optimized for desktop, tablet, and mobile devices.
-- **Contact Form:** Form validation and contact information.
 
-## 🏎️ Featured Automotive Brands
+--------------------------------------------------------------------------
+2. TEAM MEMBERS
+--------------------------------------------------------------------------
 
-Mercedes-Benz, BMW, Porsche, Audi, Ferrari, Lamborghini, Range Rover, McLaren, Rolls-Royce, Bentley, Aston Martin, and Lexus.
+Adham Mahmoud Saad Mahmoud       111213
+Ahmed Hany Ismail                111167
+Ahmed Mohamed Salah Mohamed      111125
+Ahmed Tarek Hussein Sharaf       109510
+Adam Medhat Mohamed              110869
+Salma Emad Ahmed Ibrahim         109140
+Habiba Mohamed Saeed Hamdaan     110271
+Ahmed Medhat Abdulla             110792
 
-## 🛠️ Technologies Used
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- CSS Flexbox and Grid
-- Responsive Media Queries
-- Vite (development and preview tooling)
+--------------------------------------------------------------------------
+3. PROJECT STRUCTURE
+--------------------------------------------------------------------------
 
-## 📂 Project Structure
-
-```text
 LUXORA-MOTORS/
-│
-├── index.html
-├── css/
-│   └── style.css
-│
-├── js/
-│   ├── data.js
-│   ├── collection.js
-│   └── script.js
-│
-├── pages/
-│   ├── about.html
-│   ├── cars.html
-│   ├── gallery.html
-│   └── contact.html
-│
-├── images/
-│   ├── cars/
-│   ├── gallery/
-│   ├── original/
-│   ├── edited/
-│   └── fallback/
-│
-├── photoshop/
-├── scripts/
-├── package.json
-└── README.md
-```
+  index.html
+  README.txt
+  css/style.css
+  js/data.js, collection.js, script.js
+  pages/about.html, cars.html, gallery.html, contact.html
+  images/cars/, gallery/, original/, edited/, fallback/
+  photoshop/image1.psd ... image5.psd
 
-## 🚀 How to Run
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Open `index.html` in your browser.
+--------------------------------------------------------------------------
+4. HOW TO RUN
+--------------------------------------------------------------------------
 
-For development using Vite:
+Open index.html directly in any browser. The project runs with no server
+and no internet connection: all pages, styles, scripts and images are local.
 
-```bash
-npm install
-npm run dev
-```
+For development with Vite:
+  npm install
+  npm run dev
 
-To build the project:
 
-```bash
-npm run build
-```
+--------------------------------------------------------------------------
+5. PHOTOSHOP PROJECTS
+--------------------------------------------------------------------------
 
-## 🎨 Photoshop Projects
+Five automotive photographs were edited for the Before & After section.
 
-The website includes five automotive image-editing themes:
+Project 1 - Cinematic Color Grading
+  Techniques: Color Balance, Curves, Brightness & Contrast, Selective Color,
+  Color Grading
 
-1. Cinematic Color Grading
-2. Background Replacement
-3. Blemish & Distraction Removal
-4. Dodge & Burn Enhancement
-5. Automotive Poster Composition
+Project 2 - Background Replacement
+  Techniques: Background Removal, Layer Masks, Selection Tools, Shadow
+  Creation, Color Matching
 
-The current Before & After images are illustrative editing examples. The final Adobe Photoshop deliverables and editable PSD files must be prepared separately.
+Project 3 - Blemish & Distraction Removal
+  Techniques: Spot Healing Brush, Clone Stamp, Content-Aware Fill,
+  Retouching
 
-## 📱 Responsive Design
+Project 4 - Dodge & Burn Enhancement
+  Techniques: Dodge Tool, Burn Tool, Curves, Highlight & Shadow, Sharpening
 
-The website is designed to provide a smooth browsing experience across desktop computers, tablets, and mobile devices.
+Project 5 - Automotive Poster Composition
+  Techniques: Typography, Layer Compositing, Image Masking, Color Correction,
+  Graphic Design
 
-## ⚠️ Disclaimer
+The editable Photoshop files for all five projects are in the photoshop
+folder as image1.psd to image5.psd. The untouched original photographs are
+in images/original and the edited results are in images/edited, so each
+before and after pair can be compared directly.
 
-All vehicle prices, specifications, and contact information are illustrative demo data for educational purposes only. They do not represent official manufacturer specifications or actual sales offers.
 
-## 🎓 Academic Project
+--------------------------------------------------------------------------
+6. TECHNOLOGIES
+--------------------------------------------------------------------------
 
-**Course:** Multimedia
+HTML5, CSS3, vanilla JavaScript, CSS Flexbox and Grid, responsive media
+queries, Vite for development and preview tooling.
 
-**Project Name:** LUXORA MOTORS
 
-**Students:**
-- Student 1: Adham Mahmoud Saad Mahmoud
-- Student 2: Ahmed Hany Ismail
-- Student 3: Ahmed Tarek Hussein Sharaf
-- Student 4: Adam Medhat Mohammed Nosir
-- Student 5: Ahmed Mohammed Salah
-- Student 6: Ahmed Medhat Abdullah
-- Student 7: Habiba Mohammed Saeed
-- Student 8: Salma Emad Ahmed
+--------------------------------------------------------------------------
+7. DISCLAIMER
+--------------------------------------------------------------------------
 
----
+All vehicle prices, specifications and contact details are illustrative demo
+data for educational purposes only. They do not represent official
+manufacturer specifications or actual sales offers.
 
-### LUXORA MOTORS
-*Drive Your Dream. Experience Luxury.*
+
+--------------------------------------------------------------------------
+Course: Multimedia
+Project: LUXORA MOTORS
+Academic Year 2026 / 2027
+--------------------------------------------------------------------------
